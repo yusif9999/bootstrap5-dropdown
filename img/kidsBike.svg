@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200"><line x1="69.0" y1="152.0" x2="131.0" y2="152.0" stroke="#adb5bd" stroke-width="1"/><line x1="71.4" y1="140.1" x2="128.6" y2="163.9" stroke="#adb5bd" stroke-width="1"/><line x1="78.1" y1="130.1" x2="121.9" y2="173.9" stroke="#adb5bd" stroke-width="1"/><line x1="88.1" y1="123.4" x2="111.9" y2="180.6" stroke="#adb5bd" stroke-width="1"/><line x1="100.0" y1="121.0" x2="100.0" y2="183.0" stroke="#adb5bd" stroke-width="1"/><line x1="111.9" y1="123.4" x2="88.1" y2="180.6" stroke="#adb5bd" stroke-width="1"/><line x1="121.9" y1="130.1" x2="78.1" y2="173.9" stroke="#adb5bd" stroke-width="1"/><line x1="128.6" y1="140.1" x2="71.4" y2="163.9" stroke="#adb5bd" stroke-width="1"/><circle cx="100" cy="152" r="31" fill="none" stroke="#212529" stroke-width="6"/><circle cx="100" cy="152" r="5" fill="#212529"/><line x1="189.0" y1="152.0" x2="251.0" y2="152.0" stroke="#adb5bd" stroke-width="1"/><line x1="191.4" y1="140.1" x2="248.6" y2="163.9" stroke="#adb5bd" stroke-width="1"/><line x1="198.1" y1="130.1" x2="241.9" y2="173.9" stroke="#adb5bd" stroke-width="1"/><line x1="208.1" y1="123.4" x2="231.9" y2="180.6" stroke="#adb5bd" stroke-width="1"/><line x1="220.0" y1="121.0" x2="220.0" y2="183.0" stroke="#adb5bd" stroke-width="1"/><line x1="231.9" y1="123.4" x2="208.1" y2="180.6" stroke="#adb5bd" stroke-width="1"/><line x1="241.9" y1="130.1" x2="198.1" y2="173.9" stroke="#adb5bd" stroke-width="1"/><line x1="248.6" y1="140.1" x2="191.4" y2="163.9" stroke="#adb5bd" stroke-width="1"/><circle cx="220" cy="152" r="31" fill="none" stroke="#212529" stroke-width="6"/><circle cx="220" cy="152" r="5" fill="#212529"/><path d="M100 147 L154 145 M100 157 L154 163" fill="none" stroke="#212529" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 152 L154 154 L141 112 Z" fill="none" stroke="#ffc107" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M154 154 Q176 146 200 108" fill="none" stroke="#ffc107" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M144 122 Q170 122 197 98" fill="none" stroke="#ffc107" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M194 88 L202 112 L220 152" fill="none" stroke="#ffc107" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M141 112 L137 96 M194 88 L191 72" fill="none" stroke="#212529" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M191 72 Q186 62 170 68" fill="none" stroke="#212529" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M170 68 L160 78 M170 68 L163 84 M170 68 L168 86" fill="none" stroke="#dc3545" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 152 L86 174" fill="none" stroke="#212529" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="85" cy="175" r="10" fill="#fff" stroke="#212529" stroke-width="5"/><path d="M119 89 Q120 84 130 86 L153 88 Q154 92 144 93 L128 96 Q119 97 119 89Z" fill="#212529"/><circle cx="154" cy="154" r="9" fill="#fff" stroke="#212529" stroke-width="4"/><path d="M154 154 L163 171" fill="none" stroke="#212529" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M157 172 L170 172" fill="none" stroke="#212529" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</svg>

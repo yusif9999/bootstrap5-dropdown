@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Zincir Bikes | Rental and Repair in Karşıyaka</title>
+</head>
+<body>
+    <header class="container-fluid pt-3 border-bottom">
+        <div class="container pb-3">
+            <div class="row align-items-center">
+                <div class="col-6">
+                    <div>
+                        <a href="#" class="text-decoration-none fs-4 fw-bold text-dark">
+                            <i class="bi bi-bicycle text-primary"></i>
+                            Zincir Bikes
+                        </a>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <nav class="d-flex justify-content-end">
+                        <ul class="d-none d-md-flex list-unstyled justify-content-end m-0 dropdown align-items-center">
+                            <li><a href="#rentals" class="text-decoration-none text-dark dropdown-toggle" data-bs-toggle="dropdown">Rentals</a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a href="#cityBike" class="dropdown-item">City Bike</a>
+                                    </li>
+                                    <li>
+                                        <a href="#mountainBike" class="dropdown-item">Mountain Bike</a>
+                                    </li>
+                                    <li>
+                                        <a href="#tandemBike" class="dropdown-item">Tandem (2-seater)</a>
+                                    </li>
+                                    <li>
+                                        <a href="#kidsBike" class="dropdown-item">Kids' Bike</a>
+                                    </li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li>
+                                        <a href="#rentals" class="dropdown-item">View all</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li><a href="#maintenance" class="ms-4 text-decoration-none text-dark">Maintenance</a></li>
+                            <li><a href="#contact" class="ms-4 text-decoration-none text-dark">Contact</a></li>
+                            <li><a href="tel:01230000000" class="ms-4 text-decoration-none text-light btn btn-primary">
+                                <i class="bi bi-telephone-fill"></i>
+                                <span class="d-none d-lg-inline">0123 000 00 00</span>
+                            </a></li>
+                        </ul>
+                    </nav>
+                    <div class="d-flex justify-content-end">
+                        <button type="button" class="btn btn-outline-primary d-md-none" data-bs-toggle="collapse" data-bs-target="#mobileMenu">
+                            <i class="bi bi-list fs-5"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="collapse d-md-none" id="mobileMenu">
+            <ul class="list-group list-group-flush border-top">
+                <li class="list-group-item"><a href="#rentals">Rentals</a></li>
+                <li class="list-group-item"><a href="#maintenance">Maintenance</a></li>
+                <li class="list-group-item"><a href="#contact">Contact</a></li>
+                <li class="list-group-item"><a href="tel:+902320000000">0232 000 00 00</a></li>
+            </ul>
+        </div> 
+    </header>
+    <main class="container-fluid p-0 mb-5">
+        <section class="container-fluid py-5 bg-primary mb-5">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-md-6">
+                        <div class="d-flex flex-column">
+                            <h2 class="fs-1 text-light pb-3">Explore the Karşıyaka seafront by bike</h2>
+                            <p class="fs-5 text-light pb-3">Rent by the hour or by the day, helmet and lock included. If your own bike has broken down, we repair that too.</p>
+                            <div class="d-sm-flex">
+                                <a href="#rentals" class="btn btn-warning btn-lg me-2">Rent a Bike</a>
+                                <div class="dropdown">
+                                    <button type="button" class="btn btn-outline-light btn-lg dropdown-toggle" data-bs-toggle="dropdown">Directions</button>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <h4 class="fs-6 dropdown-header">3 min walk to Karşıyaka Pier</h4>
+                                        </li>
+                                        <li>
+                                            <a href="https://www.google.com/maps/search/?api=1&query=Karşıyaka+İskelesi" class="dropdown-item">
+                                                <i class="bi bi-geo-alt me-2"></i>
+                                                Google Maps
+                                            </a>
+                                            <a href="https://yandex.com.tr/harita/?text=Karşıyaka+İskelesi" class="dropdown-item">
+                                                <i class="bi bi-map me-2"></i>
+                                                Yandex Maps
+                                            </a>
+                                        </li>
+                                        <li></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div>
+                            <img src="img/image.png" alt="" class="w-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container mb-5" id="rentals">
+            <h2 class="fw-bold">Bikes for rent</h2>
+            <p class="opacity-75 mb-4">Choose a duration and book your bike with a ready-made WhatsApp message.</p>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100" id="cityBike">
+                        <img src="img/cityBike.svg" alt="City Bike" class="bg-light w-100 rounded">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title fs-5">City bike</h3>
+                            <p class="card-text opacity-75">With a basket and 7 gears. The most comfortable choice for a seafront ride.</p>
+                            <div class="dropdown mt-auto">
+                                <button type="button" class="btn btn-outline-primary dropdown-toggle w-100" data-bs-toggle="dropdown">Select Duration</button>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#" class="dropdown-item d-flex justify-content-between">
+                                        <span>1 hour</span>
+                                        <span class="text-end fw-bold">150 ₺</span>
+                                    </a></li>
+                                    <li><a href="#" class="dropdown-item d-flex justify-content-between">
+                                        <span>3 hours</span>
+                                        <span class="text-end fw-bold">350 ₺</span>
+                                    </a></li>
+                                    <li><a href="#" class="dropdown-item d-flex justify-content-between">
+                                        <span>Full day</span>
+                                        <span class="fw-bold">600 ₺</span>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100" id="mountainBike">
+                        <img src="img/mountainBike.svg" alt="Mountain Bike" class="bg-light w-100 rounded">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title fs-5">Mountain bike</h3>
+                            <p class="card-text opacity-75">Front suspension and 21 gears. Suitable for the Yamanlar climb.</p>
+                            <div class="dropdown mt-auto">
+                                <button type="button" class="btn btn-outline-primary dropdown-toggle w-100" data-bs-toggle="dropdown">Select Duration</button>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#" class="dropdown-item d-flex justify-content-between">
+                                        <span>3 hours</span>
+                                        <span class="fw-bold">450 ₺</span>
+                                    </a></li>
+                                    <li><a href="#" class="dropdown-item d-flex justify-content-between">
+                                        <span>Full day</span>
+                                        <span class="fw-bold">800 ₺</span>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100" id="tandemBike">
+                        <img src="img/tandemBike.svg" alt="Tandem Bike" class="bg-light w-100 rounded">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title fs-5">Tandem <span class="badge bg-warning text-dark">2-seater</span></h3>
+                            <p class="card-text opacity-75">We only have two, so book ahead for the weekend.</p>
+                            <div class="dropdown mt-auto">
+                                <button type="button" class="btn btn-outline-primary dropdown-toggle w-100" data-bs-toggle="dropdown">Select Duration</button>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#" class="dropdown-item d-flex justify-content-between">
+                                        <span>1 hour</span>
+                                        <span class="fw-bold">250 ₺</span>
+                                    </a></li>
+                                    <li><a href="#" class="dropdown-item d-flex justify-content-between">
+                                        <span>3 hours</span>
+                                        <span class="fw-bold">600 ₺</span>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100" id="kidsBike">
+                        <img src="img/kidsBike.svg" alt="Kids' Bike" class="bg-light w-100 rounded">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title fs-5">Kids' bike</h3>
+                            <p class="card-text opacity-75">For ages 4-8. We can remove the training wheels if you like.</p>
+                            <div class="dropdown mt-auto">
+                                <button type="button" class="btn btn-outline-primary dropdown-toggle w-100" data-bs-toggle="dropdown">Select Duration</button>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#" class="dropdown-item d-flex justify-content-between">
+                                        <span>1 hour</span>
+                                        <span class="fw-bold">100 ₺</span>
+                                    </a></li>
+                                    <li><a href="#" class="dropdown-item d-flex justify-content-between">
+                                        <span>3 hours</span>
+                                        <span class="fw-bold">250 ₺</span>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container-fluid py-5 bg-light border-top" id="maintenance">
+            <div class="container">
+                <div class="row g-4 g-lg-5">
+                    <div class="col-12 col-lg-4">
+                        <div>
+                            <h2>Maintenance and repair</h2>
+                            <p class="opacity-75">No appointment needed, just bring your bike. We do small jobs while you wait.</p>
+                            <div class="alert alert-warning">
+                                <p class="mb-0">
+                                    <i class="bi bi-info-circle-fill"></i>
+                                    Spare parts are not included in the prices. If a part is needed, we call you first for approval.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-8">
+                        <div class="table-responsive">
+                            <table class="table border table-hover">
+                                <thead class="table-dark text-center">
+                                    <tr>
+                                        <th>Service</th>
+                                        <th>Duration</th>
+                                        <th>Price</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-center">
+                                    <tr>
+                                        <td>Tyre patch</td>
+                                        <td>15 minutes</td>
+                                        <td class="fw-bold text-nowrap">150 ₺</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Brake adjustment</td>
+                                        <td>20 minutes</td>
+                                        <td class="fw-bold text-nowrap">200 ₺</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Chain replacement</td>
+                                        <td>30 minutes</td>
+                                        <td class="fw-bold text-nowrap">250 ₺</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Full service</td>
+                                        <td>Ready the next day</td>
+                                        <td class="fw-bold text-nowrap">900 ₺</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="pt-5 pb-3 bg-dark" id="contact">
+        <div class="container">
+            <div class="row g-4 mb-4 text-center justify-content-center">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="fs-5 text-light fw-bold">
+                            <i class="bi bi-bicycle text-warning"></i>
+                            Zincir Bikes
+                        </h4>
+                        <p class="text-light opacity-75">Rental and repair in Karşıyaka.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="fs-5 text-light mb-3">Opening Hours</h4>
+                        <ul class="text-light list-unstyled">
+                            <li class="opacity-75 pb-1">Weekdays: 09:00 - 19:00</li>
+                            <li class="opacity-75">Weekends: 08:00 - 21:00</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div>
+                        <h4 class="fs-5 text-light mb-3">Contact</h4>
+                        <ul class="text-light list-unstyled">
+                            <li class="opacity-75 pb-1">Yalı St., Karşıyaka / Izmir</li>
+                            <li class="opacity-75">0232 000 00 00</li>
+                        </ul>
+                        <div>
+                            <a href="#" class="text-decoration-none text-light fs-5 me-3">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                            <a href="#" class="text-decoration-none text-light fs-5">
+                                <i class="bi bi-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <div class="d-flex justify-content-center align-items-center border-top pt-3">
+                        <p class="text-light opacity-75 mb-0">© 2026 Zincir Bikes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
+
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+    </script>
+</body>
+</html>
